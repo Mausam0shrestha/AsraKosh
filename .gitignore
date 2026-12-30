@@ -1,0 +1,18 @@
+# Laravel
+laravel-app/vendor/
+laravel-app/node_modules/
+laravel-app/.env
+laravel-app/storage/*.key
+laravel-app/public/build/
+laravel-app/public/hot
+# Python
+ai-service/venv/
+ai-service/.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
