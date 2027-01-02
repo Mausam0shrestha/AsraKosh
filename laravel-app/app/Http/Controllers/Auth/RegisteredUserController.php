@@ -45,6 +45,7 @@ class RegisteredUserController extends Controller
         'address' => $request->address,
         'password' => Hash::make($request->password),
     ]);
+    $user->assignRole('donor');
 
     event(new Registered($user));
 
