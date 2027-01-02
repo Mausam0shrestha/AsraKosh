@@ -25,5 +25,27 @@ class RoleSeeder extends Seeder
             ]
         );
         $admin->assignRole('admin');
+                $staff = User::firstOrCreate(
+            ['email' => 'staff@asrakosh.test'],
+            [
+                'name' => 'AsraKosh Staff',
+                'password' => Hash::make('Staff@12345'),
+                'date_of_birth' => '1995-01-01',
+                'address' => 'Kathmandu',
+            ]
+        );
+        $staff->assignRole('staff');
+
+        $sponsor = User::firstOrCreate(
+            ['email' => 'sponsor@asrakosh.test'],
+            [
+                'name' => 'AsraKosh Sponsor',
+                'password' => Hash::make('Sponsor@12345'),
+                'date_of_birth' => '1992-01-01',
+                'address' => 'Lalitpur',
+            ]
+        );
+        $sponsor->assignRole('sponsor');
+
     }
 }
